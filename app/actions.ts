@@ -1,14 +1,6 @@
 "use server";
 import { SERVICE_OPTIONS, SITE } from "@/lib/content";
-
-type Field = "nome" | "email" | "servico" | "mensagem";
-export interface FormState {
-  ok: boolean;
-  message: string;
-  errors: Partial<Record<Field, string>>;
-  values: Record<Field, string>;
-}
-export const initialState: FormState = { ok: false, message: "", errors: {}, values: { nome: "", email: "", servico: "", mensagem: "" } };
+import { initialState, type FormState } from "@/lib/form";
 
 const text = (d: FormData, k: string) => String(d.get(k) ?? "").trim();
 

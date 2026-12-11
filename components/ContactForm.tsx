@@ -1,6 +1,7 @@
 "use client";
 import { useActionState, useEffect, useRef } from "react";
-import { initialState, submitContact } from "@/app/actions";
+import { submitContact } from "@/app/actions";
+import { initialState } from "@/lib/form";
 import { SERVICE_OPTIONS } from "@/lib/content";
 
 export function ContactForm() {
